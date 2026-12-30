@@ -1,2 +1,2 @@
-# Hamia-games
+# Hamia-TV
 hamia-games.netlify.app
