@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAMIA FOOTBALL</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#f3f6f4;
+ color:#17251c;
+}
+header{
+ background:#075b35;
+ color:white;
+ padding:22px 15px;
+ text-align:center;
+}
+header h1{margin:0;font-size:27px}
+header p{margin:8px 0 0;color:#d6f5e2}
+nav{
+ background:#064326;
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+}
+nav a{
+ color:white;
+ text-decoration:none;
+ padding:14px;
+}
+.hero{
+ background:linear-gradient(135deg,#087b43,#063d27);
+ color:white;
+ padding:55px 20px;
+ text-align:center;
+}
+.hero h2{font-size:30px}
+.hero p{color:#d7f5e3}
+.container{padding:20px;max-width:900px;margin:auto}
+.section-title{
+ border-right:5px solid #078849;
+ padding-right:10px;
+}
+.card{
+ background:white;
+ border-radius:12px;
+ padding:18px;
+ margin:15px 0;
+ box-shadow:0 3px 12px #00000010;
+}
+.card h3{color:#087b43}
+.btn{
+ display:inline-block;
+ background:#078849;
+ color:white;
+ padding:12px 20px;
+ border-radius:7px;
+ text-decoration:none;
+}
+footer{
+ background:#064326;
+ color:white;
+ text-align:center;
+ padding:22px;
+ margin-top:30px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>⚽ HAMIA FOOTBALL</h1>
+<p>كل أخبار كرة القدم في مكان واحد</p>
+</header>
+
+<nav>
+<a href="#home">الرئيسية</a>
+<a href="#news">الأخبار</a>
+<a href="#matches">المباريات</a>
+<a href="#about">حول الموقع</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>مرحباً بكم في HAMIA FOOTBALL</h2>
+<p>أخبار، نتائج، صور وتغطيات رياضية</p>
+<a class="btn" href="#news">اكتشف الموقع</a>
+</section>
+
+<div class="container">
+
+<section id="news">
+<h2 class="section-title">📰 آخر الأخبار</h2>
+<div class="card">
+<h3>أخبار كرة القدم الجزائرية</h3>
+<p>تابع آخر المستجدات والأخبار الرياضية.</p>
+</div>
+<div class="card">
+<h3>تغطيات ومقالات رياضية</h3>
+<p>صور وتقارير حصرية من الملاعب.</p>
+</div>
+</section>
+
+<section id="matches">
+<h2 class="section-title">⚽ المباريات</h2>
+<div class="card">
+<h3>جدول المباريات والنتائج</h3>
+<p>قريباً: متابعة المباريات والنتائج.</p>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section-title">من نحن</h2>
+<div class="card">
+<p>HAMIA FOOTBALL منصة إعلامية رياضية تهتم بكرة القدم الجزائرية والعالمية والتصوير الرياضي.</p>
+</div>
+</section>
+
+</div>
+
+<footer>
+<p>© 2026 HAMIA FOOTBALL</p>
+<p>Powered by Hamia BGT</p>
+</footer>
+
+</body>
+</html>
